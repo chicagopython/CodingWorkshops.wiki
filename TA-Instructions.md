@@ -11,3 +11,6 @@
 ## Solo Project
 * The solo project folks will be at the kitchen area. We will introduce you during the start of the project night as TAs, so that people can come up to you with their question.
 * If you are free, monitor the slack channel for questions
+
+## Sign up to be a TA
+TODO
