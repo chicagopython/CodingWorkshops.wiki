@@ -15,7 +15,10 @@ To work with others.
 TODO
 
 ### Data Science
-TODO
+- [Scikit-learn](http://scikit-learn.org/stable/tutorial/index.html) documentation and tutorials
+- [Tom Augspurger](https://tomaugspurger.github.io/modern-1.html)'s guide to Pandas
+- [The (free) textbook "Elements of Statistical Learning" ](https://statweb.stanford.edu/~tibs/ElemStatLearn/) (The examples are in R, but it's a great textbook on basic concepts in data science.)
+- [PyData YouTube channel](https://www.youtube.com/user/PyDataTV)
 
 ### WebDev
 TODO
