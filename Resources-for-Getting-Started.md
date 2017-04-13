@@ -21,7 +21,8 @@ TODO
 - [PyData YouTube channel](https://www.youtube.com/user/PyDataTV)
 
 ### WebDev
-TODO
+- [Fullstack Python](https://www.fullstackpython.com/) 
+- http://docs.python-guide.org/en/latest/scenarios/web/
 
 
 ### Testing
