@@ -9,6 +9,7 @@ ChiPy’s Project Night is an open event for anyone/everyone interested in worki
 
 
 Agenda
+
 - 6:00pm: Doors Open
 - 6:10pm: Announcements (in the Atrium)
 - 6:20pm: Food Arrives (in the Kitchen)
@@ -18,22 +19,27 @@ Agenda
 
 
 RSVP Required
+
 Braintree now requires all attendees to RSVP at least 24 hours before the time of the event, for building security reasons. This cannot be waived at the door by the hosts. If you are not able to RSVP in time, we look forward to seeing you at the next event.
 
 
 Sponsors
+
 This event is FREE, thanks to our generous sponsor, Braintree! They provide the food, beverages, and venue, so please show them some love by tweeting @braintree (https://twitter.com/braintree)!
 
 
 FAQ
 
-Q: What if I’m totally new to programming and/or Python? 
+Q: What if I’m totally new to programming and/or Python?
+ 
 That’s awesome! Project night is a great place to get started. If you have less than a couple of week's worth of basics, we suggest choosing the "Projects" option (where we'll have folks to help get you started), but otherwise feel encouraged to pick whichever option interests you most! 
 
 Q: What do I need to bring to Project Night?
+
 - A laptop with working wifi and power cord.
 - Python 3. Yep, Python 3 ONLY (https://www.python.org/downloads/).
 - A text editor/IDE. For the Challenges we suggest installing either Visual Studio Code (https://code.visualstudio.com/) or Sublime Text (https://www.sublimetext.com/3) for easy setup and to make it easy to collaborate with others.
 
 Q: I have another question not listed above. Where do I ask?
+
 Register for ChiPy’s Slack (https://joinchipyslack.herokuapp.com/) and ask away in the #projectnight channel.
