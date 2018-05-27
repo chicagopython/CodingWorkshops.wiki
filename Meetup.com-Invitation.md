@@ -6,7 +6,7 @@ ChiPy’s Project Night is an open event for anyone/everyone interested in worki
 1. Challenges: In this track, organizers will group the attendees into teams of four to solve an hour-long problem together. These problems are fun, hands on coding exercises ranging from pure problem solving, web development or data science. Each team is designed to have diverse experience levels and gives team members equal opportunity to learn and share ideas. This month’s project will use {{scikit-learn}}.
 Take a look at past projects: https://github.com/chicagopython/CodingWorkshops
 
-1. Projects: Are you working on a personal project and looking for some Python help? Or may be you want to join force with some one who is working on an interesting idea! Either way, this track is for you. Here you have an open space to collaborate with others. Ask for help or help someone else if there's a question you can answer! No problem is too big or too small.
+1. Projects: Are you working on a personal project and looking for some Python help? Or may be you want to join force with some one who is working on an interesting idea! Either way, this track is for you. This is an open space to collaborate with others, ask questions or help someone else if there's a question you can answer! No problem is too big or too small.
 
 
 Agenda:
