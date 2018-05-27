@@ -20,11 +20,11 @@ RSVP Required:
 Braintree now requires all attendees to RSVP at least 24 hours before the time of the event, for building security reasons. This cannot be waived at the door by the hosts. If you are not able to RSVP in time, we look forward to seeing you at the next event.
 
 
-Sponsors
+Sponsors:
 This event is FREE, thanks to our generous sponsor, Braintree! They provide the food, beverages, and venue, so please show them some love by tweeting @braintree (https://twitter.com/braintree)!
 
 
-FAQ
+FAQ:
 Q: What if I’m totally new to programming and/or Python? 
 That’s awesome! Project night is a great place to get started. If you have less than a couple of weeks’ worth of basics, we suggest going to the "Your Projects" track. There we will have folks to help get you started. But otherwise feel encouraged to pick whatever interests you most! 
 
