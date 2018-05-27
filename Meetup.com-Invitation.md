@@ -8,12 +8,12 @@ ChiPy’s Project Night is an open event for anyone/everyone interested in worki
 1. Your Projects: Are you working on a personal project and looking for some Python help? Then this track is for you. Here you have an open space to collaborate with others. Ask for help or help someone else if there's a question you can answer! No problem is too big or too small.
 
 Agenda
-6:00pm: Doors Open
-6:10pm: Announcements (in the Atrium)
-6:20pm: Food Arrives (in the Kitchen)
-6:30pm: Work on Projects (Team Challenge or Your Projects)
-8:25pm: Closing Remarks (in the Atrium)
-8:30pm: Cleanup (volunteers appreciated)
+- 6:00pm: Doors Open
+- 6:10pm: Announcements (in the Atrium)
+- 6:20pm: Food Arrives (in the Kitchen)
+- 6:30pm: Work on Projects (Team Challenge or Your Projects)
+- 8:25pm: Closing Remarks (in the Atrium)
+- 8:30pm: Cleanup (volunteers appreciated)
 
 
 RSVP Required:
