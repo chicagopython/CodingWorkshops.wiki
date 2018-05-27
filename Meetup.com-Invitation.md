@@ -7,7 +7,7 @@ ChiPy’s Project Night is an open event for anyone/everyone interested in worki
 
 1. Your Projects: Are you working on a personal project and looking for some Python help? Then this track is for you. Here you have an open space to collaborate with others. Ask for help or help someone else if there's a question you can answer! No problem is too big or too small.
 
-Agenda
+Agenda:
 - 6:00pm: Doors Open
 - 6:10pm: Announcements (in the Atrium)
 - 6:20pm: Food Arrives (in the Kitchen)
@@ -25,6 +25,7 @@ This event is FREE, thanks to our generous sponsor, Braintree! They provide the 
 
 
 FAQ:
+
 Q: What if I’m totally new to programming and/or Python? 
 That’s awesome! Project night is a great place to get started. If you have less than a couple of weeks’ worth of basics, we suggest going to the "Your Projects" track. There we will have folks to help get you started. But otherwise feel encouraged to pick whatever interests you most! 
 
