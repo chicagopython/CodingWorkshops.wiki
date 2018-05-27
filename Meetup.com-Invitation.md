@@ -26,6 +26,7 @@ This event is FREE, thanks to our generous sponsor, Braintree! They provide the 
 
 
 FAQ
+
 Q: What if I’m totally new to programming and/or Python? 
 That’s awesome! Project night is a great place to get started. If you have less than a couple of week's worth of basics, we suggest choosing the "Projects" option (where we'll have folks to help get you started), but otherwise feel encouraged to pick whichever option interests you most! 
 
