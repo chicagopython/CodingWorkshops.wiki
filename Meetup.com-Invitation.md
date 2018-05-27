@@ -1,15 +1,14 @@
 Title: Python Project Night – {{Project Name}}
 
 What is Project Night?
-ChiPy’s Project Night is an open event for anyone/everyone interested in working on Python projects with others, regardless of level of programming experience, and in a safe environment (see our code of conduct at http://www.chipy.org/pages/conduct/). Attendees can join any of the two tracks:
+ChiPy’s Project Night is an open event for anyone/everyone interested in working on Python projects with others, regardless of level of programming experience, and in a safe environment (see our code of conduct at http://www.chipy.org/pages/conduct/). Attendees have two options:
 
-1. Challenges: In this track, organizers will group the attendees into teams of four to solve an hour-long problem together. These problems are fun, hands on coding exercises ranging from pure problem solving, web development or data science. Each team is designed to have diverse experience levels and gives team members equal opportunity to learn and share ideas. This month’s project will use {{scikit-learn}}.
-Take a look at past projects: https://github.com/chicagopython/CodingWorkshops
+1. Challenges: Challenges are fun, hands-on coding exercises covering a variety of topics -- such as pure problem solving, web development, and data science (see past challenges: https://github.com/chicagopython/CodingWorkshops). Participants will be assigned to teams of four, which will then have an hour to solve the problem at hand together. Teams are designed to have diverse experience levels, giving team members equal opportunity to learn and share ideas. This month’s project will use {{scikit-learn}}.
 
-1. Projects: Are you working on a personal project and looking for some Python help? Or may be you want to join force with some one who is working on an interesting idea! Either way, this track is for you. This is an open space to collaborate with others, ask questions or help someone else if there's a question you can answer! No problem is too big or too small.
+1. Projects:  This is an open space to collaborate with others, ask questions, or help someone else if there's a question you can answer! No problem is too big or too small. If you're working on a personal project and looking for some Python help, or you want to join forces with someone who's working on an interesting idea, this option is for you.
 
 
-Agenda:
+Agenda
 - 6:00pm: Doors Open
 - 6:10pm: Announcements (in the Atrium)
 - 6:20pm: Food Arrives (in the Kitchen)
@@ -18,33 +17,22 @@ Agenda:
 - 8:30pm: Cleanup (volunteers appreciated)
 
 
-RSVP Required:
+RSVP Required
 Braintree now requires all attendees to RSVP at least 24 hours before the time of the event, for building security reasons. This cannot be waived at the door by the hosts. If you are not able to RSVP in time, we look forward to seeing you at the next event.
 
 
-Sponsors:
+Sponsors
 This event is FREE, thanks to our generous sponsor, Braintree! They provide the food, beverages, and venue, so please show them some love by tweeting @braintree (https://twitter.com/braintree)!
 
 
-FAQ:
-
+FAQ
 Q: What if I’m totally new to programming and/or Python? 
-That’s awesome! Project night is a great place to get started. If you have less than a couple of weeks’ worth of basics, we suggest going to the "Your Projects" track. There we will have folks to help get you started. But otherwise feel encouraged to pick whatever interests you most! 
+That’s awesome! Project night is a great place to get started. If you have less than a couple of week's worth of basics, we suggest choosing the "Projects" option (where we'll have folks to help get you started), but otherwise feel encouraged to pick whichever option interests you most! 
 
-For the Team Challenges, here are a few things that's enough to get you going:
-- how does lists, dictionaries, and functions work in Python 
-- how to install packages with pip (https://packaging.python.org/tutorials/installing-packages/)
-- read through any additional instructions the organizers might have send out before the project night
-
-
-Q: What do I need to bring to the project night?
-- A laptop with working wifi and power cord
-- Python 3. Yep, Python 3 ONLY (https://www.python.org/downloads/) installed
-
-
-Q: Which text editor/IDE should I use?
-There is no shortage of great text editors or IDEs that support Python. However, at Project Night we want to make it easy to collaborate with others. Hence we suggest installing either Visual Studio Code (https://code.visualstudio.com/) or Sublime Text (https://www.sublimetext.com/3). These require less effort for setup and makes easy to work with others.
-
+Q: What do I need to bring to Project Night?
+- A laptop with working wifi and power cord.
+- Python 3. Yep, Python 3 ONLY (https://www.python.org/downloads/).
+- A text editor/IDE. For the Challenges we suggest installing either Visual Studio Code (https://code.visualstudio.com/) or Sublime Text (https://www.sublimetext.com/3) for easy setup and to make it easy to collaborate with others.
 
 Q: I have another question not listed above. Where do I ask?
-Register for ChiPy’s Slack (https://joinchipyslack.herokuapp.com/) and ask away at #projectnight channel.
+Register for ChiPy’s Slack (https://joinchipyslack.herokuapp.com/) and ask away in the #projectnight channel.
