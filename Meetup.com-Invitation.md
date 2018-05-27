@@ -1,11 +1,13 @@
 Title: Python Project Night – {{Project Name}}
 
 What is Project Night?
+
 ChiPy’s Project Night is an open event for anyone/everyone interested in working on Python projects with others, regardless of level of programming experience, and in a safe environment (see our code of conduct at http://www.chipy.org/pages/conduct/). Attendees have two options:
 
 1. Challenges: Challenges are fun, hands-on coding exercises covering a variety of topics -- such as pure problem solving, web development, and data science (see past challenges: https://github.com/chicagopython/CodingWorkshops). Participants will be assigned to teams of four, which will then have an hour to solve the problem at hand together. Teams are designed to have diverse experience levels, giving team members equal opportunity to learn and share ideas. This month’s project will use {{scikit-learn}}.
 
 1. Projects:  This is an open space to collaborate with others, ask questions, or help someone else if there's a question you can answer! No problem is too big or too small. If you're working on a personal project and looking for some Python help, or you want to join forces with someone who's working on an interesting idea, this option is for you.
+
 
 
 Agenda
@@ -18,14 +20,17 @@ Agenda
 - 8:30pm: Cleanup (volunteers appreciated)
 
 
+
 RSVP Required
 
 Braintree now requires all attendees to RSVP at least 24 hours before the time of the event, for building security reasons. This cannot be waived at the door by the hosts. If you are not able to RSVP in time, we look forward to seeing you at the next event.
 
 
+
 Sponsors
 
 This event is FREE, thanks to our generous sponsor, Braintree! They provide the food, beverages, and venue, so please show them some love by tweeting @braintree (https://twitter.com/braintree)!
+
 
 
 FAQ
